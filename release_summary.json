@@ -1,5 +1,11 @@
 [
   {
+    "id": 462379127,
+    "tag_name": "2.5.1",
+    "published_at": "2026-11-29T13:55:14Z",
+    "prerelease": false
+  },
+  {
     "id": 450098358,
     "tag_name": "2.5.0",
     "published_at": "2026-11-18T14:26:31Z",
